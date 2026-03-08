@@ -1,0 +1,21 @@
+SELECT
+    COUNT(*) AS total_lignes,
+    COUNT(name) AS name_non_null,
+    COUNT(city) AS city_non_null,
+    COUNT(state) AS state_non_null,
+    COUNT(POSTAL_CODE) AS postal_code_non_null,
+    COUNT(LONGITUDE) AS longitude_non_null,
+    COUNT(LATITUDE) AS latitude_non_null,
+    COUNT(STARS) AS stars_non_null,
+    COUNT(REVIEW_COUNT) AS review_count_non_null,
+    COUNT(address) AS address_non_null,
+    COUNT(*) - COUNT(name) AS name_null,
+    COUNT(*) - COUNT(city) AS city_null,
+    COUNT(*) - COUNT(state) AS state_null,
+    COUNT(*) - COUNT(POSTAL_CODE) AS postal_code_null,
+    COUNT(*) - COUNT(LONGITUDE) AS longitude_null,
+    COUNT(*) - COUNT(LATITUDE) AS latitude_null,
+    COUNT(*) - COUNT(STARS) AS stars_null,
+    COUNT(*) - COUNT(REVIEW_COUNT) AS review_count_null,
+    COUNT(*) - COUNT(address) AS address_null
+FROM BUSINESS;
